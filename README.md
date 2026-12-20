@@ -1,29 +1,47 @@
 # Snowflake PCB Ornament
 
-![3D Render of Snowflake Ornament]
+3D Render of Snowflake Ornament
+
 FRONT:
-https://cdn.hackclub.com/01a29594-9113-7061-b8a7-089842a145f9/3d_render.png
+
+<img width="2490" height="1606" alt="3d_renderfront" src="https://github.com/user-attachments/assets/b1e14bae-907d-4243-b80d-43cc678c197d" />
+
 BACK:
-https://cdn.hackclub.com/01a29599-83ab-7d6b-b67c-7f3317a9f688/3d_renderback.png
+
+<img width="2490" height="1606" alt="3d_renderback" src="https://github.com/user-attachments/assets/0ee631a1-78f9-4242-8279-b0ecaa547bad" />
+
 ## Description & Purpose
+
 A custom snowflake-shaped PCB ornament designed for hand-soldering (with an integrated top hanging ring). Built for Hack Club's Advent Calendar, it uses a 555 timer and a CD4017 decade counter to drive an animated LED sequence.
 
 ## Bill of Materials & Cost
 
  |Part                  | Qty|
+ 
  |NE555P (DIP-8)        | 1  |
+ 
  |CD4017 (DIP-16)       | 1  |
+ 
  |3mm LEDs              | 10 |
+ 
  |1kΩ Resistor          | 1  |
+ 
  |470Ω Resistor         | 1  |
+ 
  |50kΩ Potentiometer    | 1  | 
+ 
  |1µF Electrolytic Cap  | 1  |
+ 
  |0.01µF Disc Cap       | 1  |
+ 
  |1x2 Pin Header        | 1  |
 
 Total:$25.10
 
 ## Schematic
-![Schematic] https://cdn.hackclub.com/01a29596-45f1-791d-8c46-970d771a817c/Screenshot%202026-12-20%20232432.png
+
+<img width="1750" height="1164" alt="Screenshot 2026-12-20 232432" src="https://github.com/user-attachments/assets/6b6fea08-5eb0-4afc-8cc7-f3d6f5d8a4da" />
+
 ## PCB Layout
-![PCB Layout] https://cdn.hackclub.com/01a29596-2be1-765f-94c0-c0f7b1957f41/Screenshot%202026-12-20%20232417.png
+
+<img width="1294" height="1216" alt="Screenshot 2026-12-20 232417" src="https://github.com/user-attachments/assets/72eb45f4-c777-4d48-8f11-9b85a2685c5c" />
