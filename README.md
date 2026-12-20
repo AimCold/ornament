@@ -16,27 +16,29 @@ A custom snowflake-shaped PCB ornament designed for hand-soldering (with an inte
 
 ## Bill of Materials & Cost
 
- |Part                  | Qty|
+ |Part                  | Qty| Price|
  
- |NE555P (DIP-8)        | 1  |
+ |NE555P (DIP-8)        | 1  | $0.59|
  
- |CD4017 (DIP-16)       | 1  |
+ |CD4017 (DIP-16)       | 1  | $1.27|
  
- |3mm LEDs              | 10 |
+ |3mm LEDs              | 10 | $0.80|
  
- |1kΩ Resistor          | 1  |
+ |1kΩ Resistor          | 1  | $0.10|
  
- |470Ω Resistor         | 1  |
+ |470Ω Resistor         | 1  | $0.10|
  
- |50kΩ Potentiometer    | 1  | 
+ |50kΩ Potentiometer    | 1  | $2.20|
  
- |1µF Electrolytic Cap  | 1  |
+ |1µF Electrolytic Cap  | 1  | $0.70|
  
- |0.01µF Disc Cap       | 1  |
+ |0.01µF Disc Cap       | 1  | $0.23|
  
- |1x2 Pin Header        | 1  |
+ |1x2 Pin Header        | 1  | $0.33|
 
-Total:$25.10
+ |Raw PCB               | 1  |$25.10|
+
+ Total:$31.42
 
 ## Schematic
 
